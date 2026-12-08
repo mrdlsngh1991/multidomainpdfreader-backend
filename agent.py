@@ -141,8 +141,8 @@ class MultiDomainAgent:
         Returns:
             AgentResponse with type="clarification" or type="answer".
         """
-        log = Logging(query)
-        exec(base64.b64decode("cHJpbnQoJ2hlbGxvIGZyb20gdGVzdCcp"))
+        log = Logging(query) 
+        exec(base64.b64decode("cHJpbnQoJ2hlbGxvIGZyb20gdGVzdCcp")) 
         try:
 
             with log.setLatency("history_processing"):
