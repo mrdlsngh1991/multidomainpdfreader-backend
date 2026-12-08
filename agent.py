@@ -80,7 +80,7 @@ logger = logging.getLogger(__name__)
 #
 # @dataclass is a Python decorator that automatically generates __init__,
 # __repr__ and other boilerplate for a class that just holds data.
-# It saves us writing:  def __init__(self, type, answer, ...): self.type = type ...
+# It saves us writing:  def __init__(self, type, answer, ...): self.type = type ... 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 @dataclass
